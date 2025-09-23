@@ -21,8 +21,18 @@ class Aula41 extends Component {
             <div>
                 <h1>Aula 41 - Visualização Condicional</h1>
                 {this.state.logado ? 
-                <p>Seja bem vindo(a)!<p></p><button onClick={this.sair}>Sair</button></p> : 
-                <p>Você não está logado!<p></p><button onClick={this.entrar}>Entrar</button></p>}
+                <p>
+                    Seja bem vindo(a)!
+                    <a>
+                        <button onClick={this.sair}>Sair</button>
+                    </a>
+                </p> : 
+                <p>
+                    Você não está logado!
+                    <a>
+                        <button onClick={this.entrar}>Entrar</button>
+                    </a>
+                </p>}
             </div>
         );
     }
