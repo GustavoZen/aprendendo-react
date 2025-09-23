@@ -1,6 +1,6 @@
 import React, { Component } from "react";
 import Membro from "./components/Membro/membro";
-import Aula41 from "./components/Aulas/Aula41";
+import {Aula41, Aula42, Aula43} from "./components/Aulas"
 
 const membros = [
   { nome: "Clara", cargo: "Desenvolvedora Front-End", idade: 22 },
@@ -160,6 +160,10 @@ class App extends Component {
         <hr></hr>
         <Aula41/>
         <hr></hr>
+        <Aula42/>
+        <hr></hr>
+        <Aula43/>
+
       </div>
     );
   }
